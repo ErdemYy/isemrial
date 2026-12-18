@@ -364,7 +364,7 @@ Contributions, issues, and feature suggestions are welcome! Please check our [CO
 
 ## 📄 License & Disclaimer
 
-- **License:** No license has been specified yet. All rights reserved by the repository owner.
+- **License:** [MIT](LICENSE).
 - **Operational Copy:** The application interface is designed in natural Turkish, targeting technical workshops in Turkey. English documentation is maintained for international developer accessibility.
 - **Representative Data:** All sample organizations, technicians, and repair tickets presented in screenshots and seed scripts are fictional demo fixtures.
 
